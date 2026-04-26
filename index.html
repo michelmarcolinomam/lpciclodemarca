@@ -360,6 +360,17 @@ nav svg { height: 28px; width: auto; }
   margin-top: 56px;
 }
 
+@media (max-width: 768px) {
+  .problem-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .problem-visual {
+    order: -1;
+  }
+}
+
 .problem-list {
   display: flex;
   flex-direction: column;
